@@ -1,12 +1,12 @@
 {
-  "version": "0.22.0",
+  "version": "0.23.0",
   "description": "Model Context Protocol server for Aegisub",
   "homepage": "https://github.com/IncYami/Aegisub.MCP",
   "license": "Unknown",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/IncYami/Aegisub.MCP/releases/download/v0.22.0/aegisub-mcp.exe",
-      "hash": "4d56d7253bb0879bca37bbba970bec569ec7aac9d5b959bf8da5d0442efd8609"
+      "url": "https://github.com/IncYami/Aegisub.MCP/releases/download/v0.23.0/aegisub-mcp.exe",
+      "hash": "d6f875e67f0f05c59f5a84dcf970e642d656085742d1edcc119b41afbb777aa9"
     }
   },
   "bin": "aegisub-mcp.exe"
